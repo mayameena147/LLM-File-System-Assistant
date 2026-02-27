@@ -160,42 +160,4 @@ Example interaction:
     User: Find resumes mentioning Python
     Assistant: (calls list_files + search_in_file tools)
 
-------------------------------------------------------------------------
 
-# 🎥 Demo Video (2--3 Minutes)
-
-Your demo should show:
-
-1.  Listing resumes
-2.  Searching keyword "Python"
-3.  Reading a resume
-4.  Writing a summary file
-5.  LLM automatically calling tools
-
-------------------------------------------------------------------------
-
-# ✅ Evaluation Checklist
-
--   Structured code
--   Proper error handling
--   Tool abstraction
--   Clean README
--   Sample resume data included
--   Working LLM integration
-
-------------------------------------------------------------------------
-
-# 🚀 Bonus Ideas
-
--   Add recursive directory search
--   Add resume summarization tool
--   Add JSON export functionality
--   Add logging
--   Add unit tests
-
-------------------------------------------------------------------------
-
-# 👩‍💻 Author
-
-Your Name\
-Assignment Submission - LLM File Assistant
