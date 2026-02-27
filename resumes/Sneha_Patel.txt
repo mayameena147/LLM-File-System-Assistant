@@ -1,0 +1,8 @@
+Sneha Patel Email: sneha_patel@example.com Phone: +91-9000000000
+
+Professional Summary: Automation Engineer with strong scripting
+background.
+
+Skills: - Python - Selenium - PyTest - CI/CD - Linux
+
+Experience: Reduced regression testing time by 50%.

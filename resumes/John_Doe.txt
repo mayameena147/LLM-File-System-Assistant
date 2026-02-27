@@ -1,0 +1,8 @@
+John Doe Email: john_doe@example.com Phone: +91-9000000000
+
+Professional Summary: Backend Developer with 5 years of Python and
+Django experience.
+
+Skills: - Python - Django - REST APIs - PostgreSQL - Docker
+
+Experience: Built scalable APIs serving 1M+ users.
